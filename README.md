@@ -1,7 +1,7 @@
 # NOXIOUS URLSPOOF
 
 <p align="center">
-  <img src="logo.png" alt="NOXIOUS URLSPOOF Logo" width="400"/>
+  <img src="logo.png" alt="NOXIOUS URLSPOOF Logo" width="800"/>
 </p>
 
 Herramienta de spoofing de URLs desarrollada en Python para crear enlaces engañosos con dominios personalizados.
